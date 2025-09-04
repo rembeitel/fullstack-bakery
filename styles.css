@@ -1,0 +1,46 @@
+.brand {
+  color: red;
+  font-family: Arial;
+  font-size: 5rem;
+}
+
+nav {
+  display: flex;
+  gap: 5ch;
+  justify-content: right;
+  align-items: center;
+  border: 5px solid red;
+  background-color: blanchedalmond;
+  font-size: 2rem;
+}
+
+.branding {
+  flex-grow: 1;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+}
+
+.aside {
+  border: 5px solid red;
+  font-size: 3rem;
+  align-items: center;
+  justify-content: left;
+}
+
+ul {
+  background-color: blanchedalmond;
+}
+
+article {
+  font-size: 2rem;
+}
+
+ul {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  font-size: 3rem;
+}
